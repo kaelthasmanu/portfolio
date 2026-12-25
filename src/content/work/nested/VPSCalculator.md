@@ -1,14 +1,14 @@
 ---
-title: Calculator VPS Etecsa
+title: ETECSA VPS Pricing Calculator
 publishDate: 2022-07-04 00:00:00
-img: /assets/stock-3.jpg
-img_alt: A simple project to calculate the prices of the VPS hosted by Etecsa.
 description: |
-  A simple project to calculate the prices of the VPS hosted by Etecsa.
+  A web calculator for estimating the prices of VPS plans hosted by ETECSA.
 tags:
-  - Design
-  - Dev
   - Front-End
+  - Pricing
+  - Web App
 ---
 
-A simple project to calculate the prices of the VPS hosted by Etecsa.To visit go this link: https://calcvpsetecsa.onrender.com/
+A web calculator for estimating VPS hosting prices from ETECSA.
+
+[Open the calculator](https://calcvpsetecsa.onrender.com/).

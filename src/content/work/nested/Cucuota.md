@@ -1,17 +1,15 @@
 ---
-title: Quota Management System
+title: "Cucuota: Squid Quota API"
 publishDate: 2023-05-02 00:00:00
-img: /assets/stock-4.jpg
-img_alt: Screenshot API(Swagger UI)
 description: |
-  This project is an alternative to a quota system for Squid
+  A REST API and database-backed alternative to Squid's quota system.
 tags:
-  - Design
-  - Dev
   - Backend
-  - Database SQL
+  - REST API
+  - SQL Database
   - Microservice
-  - API Rest
 ---
 
-This project is an alternative to a quota system for Squid. You want to see the source code go to : https://github.com/kaelthasmanu/cucuota
+Cucuota provides an alternative quota-management system for Squid.
+
+[View the source on GitHub](https://github.com/kaelthasmanu/cucuota).
