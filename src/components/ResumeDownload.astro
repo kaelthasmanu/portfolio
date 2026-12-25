@@ -15,72 +15,34 @@ import Icon from './Icon.astro';
 
 <style>
 	.resume-download {
-		position: fixed;
-		top: 50%;
-		right: 1.25rem;
-		z-index: 10000;
 		display: inline-flex;
 		align-items: center;
-		gap: 0.55rem;
-		padding: 0.9rem 1.25rem;
-		border: 2px solid var(--accent2-light);
+		justify-content: center;
+		gap: 0.625rem;
+		padding: 0.875rem 1.5rem;
+		border: 1px solid var(--glass-border);
 		border-radius: var(--radius-full);
-		color: var(--accent-text-over);
-		background: var(--gradient-accent-orange);
-		box-shadow: var(--shadow-lg), var(--shadow-glow-cyan);
+		color: var(--gray-100);
+		background: var(--glass-bg);
 		font-family: var(--font-brand);
 		font-size: var(--text-sm);
-		font-weight: 700;
+		font-weight: 600;
 		line-height: 1;
 		text-decoration: none;
 		white-space: nowrap;
-		animation: resume-bounce 2.4s ease-in-out infinite;
-		transition: filter var(--hover-transition), box-shadow var(--hover-transition);
+		transition: border-color var(--hover-transition), color var(--hover-transition),
+			background-color var(--hover-transition);
 	}
 
 	.resume-download:hover,
 	.resume-download:focus-visible {
-		filter: brightness(1.15);
-		box-shadow: var(--shadow-lg), var(--shadow-glow-cyan), var(--shadow-glow);
+		border-color: var(--accent2-regular);
+		color: var(--accent2-regular);
+		background: var(--accent-subtle-overlay);
 	}
 
 	.resume-download:active {
-		filter: brightness(0.95);
-	}
-
-	@keyframes resume-bounce {
-		0%,
-		100% {
-			transform: translateY(-50%);
-			box-shadow: var(--shadow-lg), var(--shadow-glow-cyan);
-		}
-		25% {
-			transform: translateY(calc(-50% + 6px));
-		}
-		50% {
-			transform: translateY(calc(-50% - 16px));
-			box-shadow: var(--shadow-lg), 0 0 28px hsla(187, 92%, 69%, 0.4);
-		}
-		75% {
-			transform: translateY(calc(-50% + 4px));
-		}
-	}
-
-	@media (max-width: 30em) {
-		.resume-download {
-			right: 1rem;
-			padding: 0.8rem;
-		}
-
-		.resume-download span {
-			display: none;
-		}
-	}
-
-	@media (prefers-reduced-motion: reduce) {
-		.resume-download {
-			animation: none;
-		}
+		transform: translateY(1px);
 	}
 
 	@media (forced-colors: active) {
@@ -88,7 +50,6 @@ import Icon from './Icon.astro';
 			color: ButtonText;
 			background: ButtonFace;
 			border-color: ButtonText;
-			box-shadow: none;
 		}
 	}
 </style>
