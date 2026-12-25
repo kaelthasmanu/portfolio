@@ -7,6 +7,8 @@ tags:
   - Dashboard
 description: |
   A dashboard for parsing Squid proxy logs, exploring connection activity, and managing usage quotas.
+img: /assets/squidstats.jpg
+img_alt: Screenshot of the SquidStats dashboard
 ---
 
 SquidStats helps network administrators inspect Squid proxy logs and monitor connection activity.
